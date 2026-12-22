@@ -1,22 +1,13 @@
 {
-  "userId" : "f4aa6364-82ce-43f2-92bc-3dda96141c9e",
+  "userId" : "dbd6ca4a-bb55-4240-8ea1-4a3b54fb05fb",
   "links" : [ {
-    "id" : "IR2jki",
-    "originalUrl" : "https://yandex.ru",
-    "userId" : "f4aa6364-82ce-43f2-92bc-3dda96141c9e",
+    "id" : "aB123x",
+    "originalUrl" : "https://google.com",
+    "userId" : "dbd6ca4a-bb55-4240-8ea1-4a3b54fb05fb",
     "maxClicks" : 10,
-    "clickCount" : 0,
-    "createdAt" : "2026-11-25T17:32:57.164705200Z",
-    "expiresAt" : "2026-11-26T17:32:57.164705200Z",
-    "active" : true
-  }, {
-    "id" : "AMagNr",
-    "originalUrl" : "https://adblockplus.org/de/whats-new?s=ipmnt&ipm-campaign-id=2026-11-25-abp-nt&er=AhrxAkyM&ev=CAL%2FVA%3D%3D&ca=GCB1&DE_EXCEPTION=1",
-    "userId" : "f4aa6364-82ce-43f2-92bc-3dda96141c9e",
-    "maxClicks" : 3,
-    "clickCount" : 0,
-    "createdAt" : "2026-11-25T18:41:43.144248100Z",
-    "expiresAt" : "2026-11-26T18:41:43.144248100Z",
+    "clickCount" : 3,
+    "createdAt" : "2026-12-22T04:30:16.744344Z",
+    "expiresAt" : "2026-12-23T04:30:16.744344Z",
     "active" : true
   } ]
 }

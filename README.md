@@ -127,7 +127,7 @@ mvn clean test
 mvn package
 ```
 
-5. Открыть проект в Java IDE и запустить класс:
+5. Открыть проект вgit  Java IDE и запустить класс:
 
 ```text
 linkshortener.Main
