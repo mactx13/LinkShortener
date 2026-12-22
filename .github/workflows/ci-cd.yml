@@ -26,8 +26,15 @@ jobs:
           java-version: '21'
           cache: maven
 
+      - name: Check Maven distribution URL
+        run: |
+          curl -fIL --retry 3 \
+            https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.10.3/apache-maven-3.10.3-bin.zip
+
       - name: Build and run tests
         run: ./mvnw --batch-mode --no-transfer-progress clean verify
+        env:
+          MVNW_VERBOSE: true
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
